@@ -1,4 +1,4 @@
-/* Copyright (C) 2024-2026 Stefan-Mihai MOGA
+/* Copyright (C) 2024-2027 Stefan-Mihai MOGA
 This file is part of IntelliView application developed by Stefan-Mihai MOGA.
 IntelliView is an alternative Windows version to the famous Microsoft Photo!
 
@@ -45,6 +45,6 @@ IntelliView. If not, see <http://www.opensource.org/licenses/gpl-3.0.html>*/
 
 #define INSTALLER_URL _T("https://www.moga.doctor/freeware/IntelliViewSetup.msi")
 #define APPLICATION_URL _T("https://www.moga.doctor/freeware/IntelliView.xml")
-#define USER_MANUAL_URL _T("https://www.moga.doctor/intelliview/")
+#define USER_MANUAL_URL _T("https://www.moga.doctor/freeware/IntelliView.html")
 
 #endif //PCH_H
